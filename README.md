@@ -1,30 +1,90 @@
 # Sääsovellus Pythonilla
 
-Tämä sääsovellus on Pythonilla toteutettu sovellus, joka käyttää FMI Open Data -rajapintaa säätietojen hakemiseen. Sovellus tallentaa säätiedot SQL-tietokantaan ja tarjoaa yksinkertaisen web-käyttöliittymän tietojen näyttämiseen.
-Toiminta
+Pythonilla toteutettu sääsovellus, joka hyödyntää **FMI Open Data -rajapintaa** säätietojen hakemiseen. Sovellus tallentaa haetut tiedot SQL-tietokantaan ja tarjoaa web-käyttöliittymän niiden tarkasteluun.
 
-• Säädatan haku: Sovellus käyttää FMI Open Data -rajapintaa hakeakseen ajantasaista säätietoa eri havaintoasemilta.
+Projektin yhteydessä kerättyä säädataa hyödynnettiin myös erillisessä **Power BI -raportissa**, jossa tietoja visualisoitiin ja analysoitiin interaktiivisten näkymien avulla.
 
-• Tietokanta: Haetut säätiedot tallennetaan SQL-tietokantaan, jotta niitä voidaan käsitellä ja näyttää joustavasti.
+## Teknologiat
 
-• Web-käyttöliittymä: Sovellus tarjoaa yksinkertaisen web-käyttöliittymän, jossa käyttäjä voi nähdä tallennetut säätiedot taulukkomuodossa.
+- **Python** – säädatan haku ja käsittely
+- **FMI Open Data API** – säätietojen lähde
+- **SQL** – säätietojen tallennus
+- **Power BI** – datan visualisointi ja raportointi
+- **Web-käyttöliittymä** – tallennettujen säätietojen tarkastelu
 
-Asennus
+## Toiminta
 
-• Kloonaa repository.
+### Säädatan haku
 
-• Asenna tarvittavat kirjastot: pip install -r requirements.txt.
+Sovellus käyttää FMI Open Data -rajapintaa hakeakseen säätietoja eri havaintoasemilta.
 
-• Aseta SQL-tietokantaan liittyvät tiedot config.py-tiedostoon.
+### Datan tallennus
 
-• Suorita sovellus: python main_app.py.
+Haetut säätiedot tallennetaan SQL-tietokantaan, josta niitä voidaan hakea ja käsitellä myöhempää käyttöä varten.
 
-• Avaa selain ja siirry osoitteeseen http://localhost:5000 nähdäksesi säätiedot.
+### Web-käyttöliittymä
 
-Lisätiedot
+Sovellus tarjoaa yksinkertaisen web-käyttöliittymän, jossa käyttäjä voi tarkastella tietokantaan tallennettuja säätietoja taulukkomuodossa.
 
-• Lisätietoja sovelluksen toiminnasta, kontribuoinnista ja lisenssistä löydät README.md-tiedostosta.
+## Power BI -visualisointi
 
-Huomautus
+Projektissa kerättyä ja SQL-tietokantaan tallennettua säädataa hyödynnettiin myös erillisessä Power BI -raportissa.
 
-• Sovellus on tarkoitettu opetuskäyttöön, ja sen tulee noudattaa FMI Open Data -palvelun käyttöehtoja.
+Power BI:llä toteutettu interaktiivinen raportti mahdollistaa säädatan visuaalisen tarkastelun ja analysoinnin. Raportti muodostaa projektin erillisen visualisointiosuuden, eikä Power BI -toteutus sisälly GitHub-repositorion Python-sovellukseen.
+
+### Raportin kuvakaappaukset
+
+Lisää tähän omat kuvakaappauksesi Power BI -raportista.
+
+![Power BI -raportin yleisnäkymä](images/powerbi-dashboard.png)
+
+![Power BI -raportin tarkempi näkymä](images/powerbi-details.png)
+
+### Sovelluksen käyttöliittymä
+
+Lisää tähän halutessasi kuvakaappaus Python-sovelluksen web-käyttöliittymästä.
+
+![Sääsovelluksen web-käyttöliittymä](images/weather-app.png)
+
+## Asennus ja käyttöönotto
+
+### 1. Kloonaa repository
+
+```bash
+git clone REPOSITORY_URL
+cd REPOSITORY_NAME
+```
+
+### 2. Asenna tarvittavat kirjastot
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Määritä tietokantayhteys
+
+Aseta SQL-tietokantaan liittyvät yhteystiedot projektin `config.py`-tiedostoon.
+
+### 4. Käynnistä sovellus
+
+```bash
+python main_app.py
+```
+
+### 5. Avaa sovellus selaimessa
+
+Siirry osoitteeseen:
+
+http://localhost:5000
+
+Sovelluksen web-käyttöliittymässä voit tarkastella tallennettuja säätietoja.
+
+## Projektin tarkoitus
+
+Projektin tavoitteena oli harjoitella ja soveltaa Python-ohjelmointia, ulkoisten REST API -rajapintojen hyödyntämistä, SQL-tietokantojen käyttöä sekä datan käsittelyä ja visualisointia.
+
+Projekti yhdistää datan keräämisen, tallentamisen, käsittelyn ja raportoinnin yhdeksi kokonaisuudeksi.
+
+## Huomautus
+
+Sovellus on toteutettu opetuskäyttöön. FMI Open Data -palvelun käyttöä koskevia ehtoja tulee noudattaa.
