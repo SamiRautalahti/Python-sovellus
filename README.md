@@ -34,11 +34,12 @@ Power BI:llä toteutettu interaktiivinen raportti mahdollistaa säädatan visuaa
 
 ### Raportin kuvakaappaukset
 
-Lisää tähän omat kuvakaappauksesi Power BI -raportista.
+<img width="1307" height="727" alt="Näyttökuva 2024-12-07 124055" src="https://github.com/user-attachments/assets/0c6ed9fd-a787-4d0b-9189-54ef87d806a1" />
 
-![Power BI -raportin yleisnäkymä](images/powerbi-dashboard.png)
+<img width="1303" height="724" alt="Näyttökuva 2024-12-07 124014" src="https://github.com/user-attachments/assets/006c518c-9232-48f9-a263-441ef90971d3" />
 
-![Power BI -raportin tarkempi näkymä](images/powerbi-details.png)
+<img width="1301" height="728" alt="Näyttökuva 2024-12-07 123951" src="https://github.com/user-attachments/assets/a6fe3813-a5e2-499d-9f0b-a97b55551575" />
+
 
 ### Sovelluksen käyttöliittymä
 
