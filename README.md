@@ -40,13 +40,6 @@ Power BI:llä toteutettu interaktiivinen raportti mahdollistaa säädatan visuaa
 
 <img width="1301" height="728" alt="Näyttökuva 2024-12-07 123951" src="https://github.com/user-attachments/assets/a6fe3813-a5e2-499d-9f0b-a97b55551575" />
 
-
-### Sovelluksen käyttöliittymä
-
-Lisää tähän halutessasi kuvakaappaus Python-sovelluksen web-käyttöliittymästä.
-
-![Sääsovelluksen web-käyttöliittymä](images/weather-app.png)
-
 ## Asennus ja käyttöönotto
 
 ### 1. Kloonaa repository
