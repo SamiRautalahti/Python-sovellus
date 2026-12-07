@@ -20,8 +20,8 @@ for time, data in obs.data.items():
 
 # Yhdistä SQL Server -tietokantaan
 server = ' '
-database = 'tietokanta'
-username = 'DESKTOP-368NHB7\\sampp'
+database = ''
+username = ''
 password = ''
 driver = '{ODBC Driver 17 for SQL Server}'
 
